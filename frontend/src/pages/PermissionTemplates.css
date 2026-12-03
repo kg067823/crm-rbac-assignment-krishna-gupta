@@ -190,3 +190,296 @@
         font-size: 13px;
     }
 }
+
+/* This app does not load Tailwind, so provide the utilities used by this page. */
+.permission-templates-page.space-y-6 > * + *,
+.permission-templates-page .space-y-6 > * + * {
+    margin-top: 24px;
+}
+
+.permission-templates-page .space-y-3 > * + * {
+    margin-top: 12px;
+}
+
+.permission-templates-page .flex {
+    display: flex;
+}
+
+.permission-templates-page .flex-col {
+    flex-direction: column;
+}
+
+.permission-templates-page .flex-wrap {
+    flex-wrap: wrap;
+}
+
+.permission-templates-page .items-center {
+    align-items: center;
+}
+
+.permission-templates-page .items-start {
+    align-items: flex-start;
+}
+
+.permission-templates-page .justify-between {
+    justify-content: space-between;
+}
+
+.permission-templates-page .justify-center {
+    justify-content: center;
+}
+
+.permission-templates-page .shrink-0 {
+    flex-shrink: 0;
+}
+
+.permission-templates-page .block {
+    display: block;
+}
+
+.permission-templates-page .w-full {
+    width: 100%;
+}
+
+.permission-templates-page .mx-auto {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.permission-templates-page .text-center {
+    text-align: center;
+}
+
+.permission-templates-page .gap-2 {
+    gap: 8px;
+}
+
+.permission-templates-page .gap-3 {
+    gap: 12px;
+}
+
+.permission-templates-page .gap-4 {
+    gap: 16px;
+}
+
+.permission-templates-page .mt-1 {
+    margin-top: 4px;
+}
+
+.permission-templates-page .mt-2 {
+    margin-top: 8px;
+}
+
+.permission-templates-page .mb-2 {
+    margin-bottom: 8px;
+}
+
+.permission-templates-page .mb-3 {
+    margin-bottom: 12px;
+}
+
+.permission-templates-page .mb-5 {
+    margin-bottom: 20px;
+}
+
+.permission-templates-page .p-2 {
+    padding: 8px;
+}
+
+.permission-templates-page .p-3 {
+    padding: 12px;
+}
+
+.permission-templates-page .p-5 {
+    padding: 20px;
+}
+
+.permission-templates-page .p-6 {
+    padding: 24px;
+}
+
+.permission-templates-page .p-8 {
+    padding: 32px;
+}
+
+.permission-templates-page .px-4 {
+    padding-left: 16px;
+    padding-right: 16px;
+}
+
+.permission-templates-page .px-5 {
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.permission-templates-page .px-2\.5 {
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.permission-templates-page .py-1 {
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+
+.permission-templates-page .py-2 {
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+.permission-templates-page .text-xs {
+    font-size: 12px;
+}
+
+.permission-templates-page .text-sm {
+    font-size: 14px;
+}
+
+.permission-templates-page .font-medium {
+    font-weight: 500;
+}
+
+.permission-templates-page .text-white {
+    color: #ffffff;
+}
+
+.permission-templates-page .text-gray-400 {
+    color: #9ca3af;
+}
+
+.permission-templates-page .text-gray-500 {
+    color: #6b7280;
+}
+
+.permission-templates-page .text-gray-700 {
+    color: #374151;
+}
+
+.permission-templates-page .text-gray-800 {
+    color: #1f2937;
+}
+
+.permission-templates-page .text-blue-600 {
+    color: #2563eb;
+}
+
+.permission-templates-page .text-blue-700 {
+    color: #1d4ed8;
+}
+
+.permission-templates-page .text-red-700 {
+    color: #b91c1c;
+}
+
+.permission-templates-page .text-green-700 {
+    color: #15803d;
+}
+
+.permission-templates-page .text-yellow-800 {
+    color: #854d0e;
+}
+
+.permission-templates-page .bg-white {
+    background-color: #ffffff;
+}
+
+.permission-templates-page .bg-blue-600 {
+    background-color: #2563eb;
+}
+
+.permission-templates-page .bg-blue-600:hover:not(:disabled),
+.permission-templates-page [class~="hover:bg-blue-700"]:hover:not(:disabled) {
+    background-color: #1d4ed8;
+}
+
+.permission-templates-page [class~="hover:bg-gray-50"]:hover:not(:disabled) {
+    background-color: #f9fafb;
+}
+
+.permission-templates-page [class~="hover:bg-gray-100"]:hover:not(:disabled) {
+    background-color: #f3f4f6;
+}
+
+.permission-templates-page [class~="hover:bg-blue-50"]:hover:not(:disabled) {
+    background-color: #eff6ff;
+}
+
+.permission-templates-page .bg-red-50 {
+    background-color: #fef2f2;
+}
+
+.permission-templates-page .bg-green-50 {
+    background-color: #f0fdf4;
+}
+
+.permission-templates-page .bg-yellow-50 {
+    background-color: #fefce8;
+}
+
+.permission-templates-page .bg-green-100 {
+    background-color: #dcfce7;
+    color: #15803d;
+}
+
+.permission-templates-page .bg-gray-100 {
+    background-color: #f3f4f6;
+    color: #6b7280;
+}
+
+.permission-templates-page .border {
+    border: 1px solid #d1d5db;
+}
+
+.permission-templates-page .border-b {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.permission-templates-page .border-gray-200 {
+    border-color: #e5e7eb;
+}
+
+.permission-templates-page .border-gray-300 {
+    border-color: #d1d5db;
+}
+
+.permission-templates-page .border-red-200 {
+    border-color: #fecaca;
+}
+
+.permission-templates-page .border-green-200 {
+    border-color: #bbf7d0;
+}
+
+.permission-templates-page .border-yellow-200 {
+    border-color: #fde68a;
+}
+
+.permission-templates-page .border-blue-200 {
+    border-color: #bfdbfe;
+}
+
+.permission-templates-page .divide-y > * + * {
+    border-top: 1px solid #e5e7eb;
+}
+
+.permission-templates-page [class~="disabled:opacity-50"]:disabled {
+    opacity: 0.5;
+}
+
+@media (min-width: 640px) {
+    .permission-templates-page [class~="sm:flex-row"] {
+        flex-direction: row;
+    }
+
+    .permission-templates-page [class~="sm:items-center"] {
+        align-items: center;
+    }
+
+    .permission-templates-page [class~="sm:justify-between"] {
+        justify-content: space-between;
+    }
+
+    .permission-templates-page [class~="sm:max-w-xs"] {
+        max-width: 320px;
+    }
+}
