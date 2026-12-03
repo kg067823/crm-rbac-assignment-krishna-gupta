@@ -1,0 +1,192 @@
+
+/* =========================================
+   PERMISSION TEMPLATES PAGE
+========================================= */
+
+.permission-templates-page {
+    width: 100%;
+    padding: 8px 0 30px;
+    color: #1e293b;
+}
+
+/* Page header */
+
+.permission-templates-page h1 {
+    font-size: 27px;
+    font-weight: 700;
+    letter-spacing: -0.6px;
+    color: #111827;
+}
+
+.permission-templates-page h2 {
+    font-size: 18px;
+    font-weight: 650;
+    color: #1f2937;
+}
+
+.permission-templates-page h3 {
+    font-size: 15px;
+    font-weight: 650;
+    color: #1f2937;
+}
+
+/* Description */
+
+.permission-templates-page p {
+    line-height: 1.6;
+}
+
+/* Main cards */
+
+.permission-templates-page .rounded-xl {
+    border: 1px solid #e2e8f0;
+    border-radius: 13px;
+    background: #ffffff;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.045);
+}
+
+/* Card header */
+
+.permission-templates-page .border-b {
+    border-color: #e5e7eb;
+}
+
+/* Buttons */
+
+.permission-templates-page button {
+    min-height: 38px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.permission-templates-page button:hover:not(:disabled) {
+    transform: translateY(-1px);
+}
+
+.permission-templates-page button:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+/* Primary buttons */
+
+.permission-templates-page button.bg-blue-600 {
+    background: #2563eb;
+    color: #ffffff;
+    border: 1px solid #2563eb;
+}
+
+.permission-templates-page button.bg-blue-600:hover:not(:disabled) {
+    background: #1d4ed8;
+    border-color: #1d4ed8;
+}
+
+/* Inputs */
+
+.permission-templates-page input[type="text"],
+.permission-templates-page select {
+    width: 100%;
+    min-height: 42px;
+    padding: 9px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #1f2937;
+    font-size: 14px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.permission-templates-page input[type="text"]:focus,
+.permission-templates-page select:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* Checkbox and radio */
+
+.permission-templates-page input[type="checkbox"],
+.permission-templates-page input[type="radio"] {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+    accent-color: #2563eb;
+    cursor: pointer;
+}
+
+/* Permission option labels */
+
+.permission-templates-page label {
+    border-radius: 9px;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.permission-templates-page label:hover {
+    background-color: #f8fafc;
+    border-color: #93c5fd;
+}
+
+/* Permission badges */
+
+.permission-templates-page .rounded-full {
+    border: 1px solid transparent;
+    font-size: 11px;
+    font-weight: 650;
+    letter-spacing: 0.1px;
+}
+
+.permission-templates-page .bg-green-100 {
+    border-color: #bbf7d0;
+}
+
+.permission-templates-page .bg-gray-100 {
+    border-color: #e5e7eb;
+}
+
+/* Template rows */
+
+.permission-templates-page .divide-y > div {
+    transition: background-color 0.2s ease;
+}
+
+.permission-templates-page .divide-y > div:hover {
+    background-color: #fafcff;
+}
+
+/* Feedback messages */
+
+.permission-templates-page .bg-red-50 {
+    border-radius: 9px;
+    border: 1px solid #fecaca;
+}
+
+.permission-templates-page .bg-green-50 {
+    border-radius: 9px;
+    border: 1px solid #bbf7d0;
+}
+
+.permission-templates-page .bg-yellow-50 {
+    border-radius: 9px;
+    border: 1px solid #fde68a;
+}
+
+/* Responsive */
+
+@media (max-width: 640px) {
+    .permission-templates-page {
+        padding: 4px 0 20px;
+    }
+
+    .permission-templates-page h1 {
+        font-size: 23px;
+    }
+
+    .permission-templates-page .rounded-xl {
+        border-radius: 10px;
+    }
+
+    .permission-templates-page button {
+        font-size: 13px;
+    }
+}
